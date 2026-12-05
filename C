@@ -1,0 +1,7 @@
+datos      
+documentos  
+graficos  
+resultados   
+scripts        
+README.md      
+
